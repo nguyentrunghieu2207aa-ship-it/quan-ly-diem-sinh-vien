@@ -81,5 +81,5 @@ st.pyplot(fig)
 plt.close(fig)
 
 st.divider()
-st.caption("Người tạo ứng dụng: [Nguyễn Trung Hiếu]")
-st.caption("MSSV: [052208002550]")
+st.caption("Người tạo ứng dụng: Nguyễn Trung Hiếu")
+st.caption("MSSV: 052208002550")
