@@ -54,8 +54,8 @@ c1.metric("Điểm trung bình lớp", f"{df['Tong_ket'].mean():.2f}")
 c2.metric("Số sinh viên đạt", so_dat)
 c3.metric("Tổng số sinh viên", len(df))
 
-st.write(f"**Sinh viên có điểm cao nhất:** {sv_max['Ho_ten']} – {sv_max['Tong_ket']:.2f}")
-st.write(f"**Sinh viên có điểm thấp nhất:** {sv_min['Ho_ten']} – {sv_min['Tong_ket']:.2f}")
+st.write(f"**Sinh viên có điểm cao nhất:** {sv_max['Ho_ten']} - {sv_max['Tong_ket']:.2f}")
+st.write(f"**Sinh viên có điểm thấp nhất:** {sv_min['Ho_ten']} - {sv_min['Tong_ket']:.2f}")
 
 st.subheader("3. Tra cứu điểm sinh viên")
 ten_sv = st.selectbox("Chọn một sinh viên", df["Ho_ten"].tolist())
