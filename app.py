@@ -6,8 +6,8 @@ st.set_page_config(page_title="Quản lý điểm sinh viên", page_icon="📚",
 
 # DỮ LIỆU MẪU: thay bằng dữ liệu thật của nhóm nếu cần
 data = {
-    "Ho_ten": ["An", "Binh", "Chi", "Dung", "Ha",
-               "Lan", "Minh", "Nam", "Phuc", "Trang"],
+    "Ho_ten": ["An", "Bình", "Chi", "Dũng", "Hà",
+               "Lan", "Minh", "Nam", "Phúc", "Trang"],
     "Chuyen_can": [8, 9, 7, 10, 8, 6, 9, 7, 8, 10],
     "Giua_ky": [7, 8, 9, 8, 7, 8, 9, 8, 7, 9],
     "Cuoi_ky": [8, 9, 8, 9, 8, 7, 9, 8, 9, 10]
