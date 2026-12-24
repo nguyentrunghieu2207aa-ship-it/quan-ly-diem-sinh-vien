@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 
-st.set_page_config(page_title="Quản lý điểm sinh viên", page_icon="📚", layout="wide")
+st.set_page_config(page_title="Quản lý điểm sinh viê", page_icon="📚", layout="wide")
 
 # DỮ LIỆU MẪU: thay bằng dữ liệu thật của nhóm nếu cần
 data = {
