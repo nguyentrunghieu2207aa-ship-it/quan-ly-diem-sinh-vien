@@ -31,7 +31,7 @@ def xep_loai(diem):
 
 df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
 
-st.title("QUẢN LÝ ĐIỂM SINH VIÊN-")
+st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 
 st.subheader("1. Bảng điểm sinh viên")
 bang_hien_thi = df.rename(columns={
